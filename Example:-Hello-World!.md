@@ -14,13 +14,32 @@ Like every language in the last fifty years, we begin with a Hello World! exampl
 
 ## Process Description ##
 
+The C# source is shown in Listing 1.
+
+    using Atomic.Core;
+    namespace Atomic.Samples {
+        public class HelloWorld : AtomicProcess {
+            public HelloWorld() {
+                StartEvent.Values = new IValue[] { new AtomicValue() { Name = "outputStream" } };
+                StartEvent.RunFunction = HelloWorldFunctions.DisplayHelloMessage;
+
+                StopEvent.StartCondition = new TaskCondition() {
+                    Task = StartEvent,
+                    MetFunction = CoreFunctions.TaskDone
+                };
+            }
+        }
+    }
+
+Listing 1. C# code sample
+
     <?xml version="1.0" encoding="utf-8"?>
     <atomic:app xmlns:atomic="http://www.atomicplatform.com/Process">
       <process name="HelloWorld" startEvent="11404313" stopEvent="52727599" />
       <conditions>
-        <condition id="17654054" name="condition17654054" function="19699911" task="11404313" />
-        <condition id="14303791" name="condition14303791" function="30880833" task="11404313" />
-        <condition id="51393439" name="condition51393439" function="19699911" task="52727599" />
+        <condition id="17654054" name="Start Event - Stop" function="19699911" task="11404313" />
+        <condition id="14303791" name="Stop Event - Start" function="30880833" task="11404313" />
+        <condition id="51393439" name="Stop Event - Stop" function="19699911" task="52727599" />
       </conditions>
       <tasks>
         <task id="11404313" name="Start Process" values="23264094" stopCondition="17654054" function="49584532" />
