@@ -1,5 +1,3 @@
-# Hello World example #
-
 Like every language in the last fifty years, we begin with a Hello World! example.
 
 ## BPMN Design ##
@@ -46,15 +44,13 @@ The BPMN diagram in XML format is shown in Listing 1.
 
 **Listing 1. BPMN Diagram in XML Format**
 
-This design, while runnable, has several limitations.  
+This design, while runnable, makes the following assumptions:  
 
-1. The Activiti platform (located at [http://activiti.org](http://activiti.org)) uses proprietary tags to solve some of the XML format limitations of the BPMN specification.  
+1. Task conditions are implicitly implied using sequence flows.
 
-2. While inline scripting is available, the scripts must be in a format that is understood by a Java-based runtime.  Furthermore, it appears that a fair amount of Java coding is needed to make some of the more complex operations function properly.
+2. The scripting language is explicitly set and requires both expertise in the scripting language and an external DLL to parse and execute the script.
 
-3. The scripts themselves can have both conditional (if/then, while) and operational statements (set x, run function xyz()).  
-
-4. Injecting values into the process requires both a proprietary tag and backend Java code.
+3. The scripting language permits both conditional (`if/then/else`, `while`) and executable code (`set x = 4`, `run function xyz()`).  Permitting conditional logic will cause logic not fully captured in the diagram.
 
 ## The Atomic Platform Method ##
 
