@@ -8,7 +8,7 @@ Like every language in the last fifty years, we begin with a Hello World! exampl
 
 2. Add a start event, script task, and end event to the diagram.
 
-3. Attach a sequence flow from the start event to the script task.  Set the identifier to ""startDone".
+3. Attach a sequence flow from the start event to the script task.  Set the identifier to "startDone".
 
 4. Attach a sequence flow from the script task to the end event.  Set the identifier to "taskDone".
 
@@ -86,7 +86,7 @@ This is represented in XML format in Listing 2.
        </conditions>
     /atomic:app>
 
-** Listing 2.  Atomic Framework version of "Hello world" in XML **
+**Listing 2.  Atomic Framework version of "Hello world" in XML**
 
 Tasks are restricted from only modifying values and running functions.  Conditions are limited to comparison operations.  Conditions are separated from the task definition to allow multiple tasks to utilize the same condition.
 
@@ -106,7 +106,7 @@ As a step further, suppose that a person has visual and/or motor disabilities.  
             when task “Display Greeting” is done
     end
 
-** Listing 3.  Atomic Framework version of "Hello World!" in English Text **
+**Listing 3.  Atomic Framework version of "Hello World!" in English Text**
 
 With speech text, this also opens up other possibilities.  The keywords above can be replaced with one or more equivalent terms.  For example, the keyword "define" could be replaced with "create" or abbreviated with "def".  
 
