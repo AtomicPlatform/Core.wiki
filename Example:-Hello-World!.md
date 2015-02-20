@@ -89,25 +89,3 @@ This is represented in XML format in Listing 2.
 **Listing 2.  Atomic Framework version of "Hello world" in XML**
 
 Tasks are restricted from only modifying values and running functions.  Conditions are limited to comparison operations.  Conditions are separated from the task definition to allow multiple tasks to utilize the same condition.
-
-
-## Atomic Framework Scripting Language ##
-
-The framework scripting borrows heavily from the original BASIC specification from the 1960s.  It lends itself well to conversational text and does not contain parenthesis, curly braces, brackets, and semi-colons.  Being platform agnostic allows for a runtime engine on a specific platform to convert the instruction into a native version.  For example, here are some common translations to the example command.
-
-### Atomic command ###
-    print "Hello World!"
-### C# ###
-    static public void DisplayGreeting() {
-        Console.WriteLine("Hello World!");
-    }
-### Java ###
-    static public void DisplayGreeting() {
-        System.out.println("Hello World");
-    }
-### Javascript ###
-    <script language="text/javascript">
-        document.writeln('Hello World');
-    </script>
-
-In other words, the native platform determines what the corresponding command is, not the designer.
