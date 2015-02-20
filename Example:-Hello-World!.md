@@ -84,7 +84,7 @@ This is represented in XML format in Listing 2.
            <taskCondition id="start_done" name="Start Done" task="_start" state="Done" />
            <taskCondition id="task_done" name="Task Done" task="display_greeting" state="Done" />
        </conditions>
-   </atomic:app>
+    /atomic:app>
 
 ** Listing 2.  Atomic Framework version of "Hello world" in XML **
 
