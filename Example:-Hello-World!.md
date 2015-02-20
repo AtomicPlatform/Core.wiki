@@ -90,43 +90,6 @@ This is represented in XML format in Listing 2.
 
 Tasks are restricted from only modifying values and running functions.  Conditions are limited to comparison operations.  Conditions are separated from the task definition to allow multiple tasks to utilize the same condition.
 
-## Using Speech Text ##
-
-As a step further, suppose that a person has visual and/or motor disabilities.  Instead of being able to type in the above listing, the person could just use voice recognition to describe the above process.  An example script is shown in Listing 3.
-
-    define process with name "Hello World"
-        with stop event
-            set start condition to “Task Done”
-        add task with name “Display Greeting”
-            set start condition to “Start Done”
-            do print “Hello world!”
-        add condition with name “Start Done”
-            when start event is done
-        add condition with name “Task Done”
-            when task “Display Greeting” is done
-    end
-
-**Listing 3.  Atomic Framework version of "Hello World!" in English Text**
-
-With speech text, this also opens up other possibilities.  The keywords above can be replaced with one or more equivalent terms.  For example, the keyword "define" could be replaced with "create" or abbreviated with "def".  
-
-Or they could be replaced with terms in a different spoken language.  In French, the above spoken code may look like Listing 4.
-
-    définir les processus avec le nom "Bonjour tout le monde"
-        avec événement d'arrêt
-            jeu condition de démarrage à la "Tâche Fait"
-        d'ajouter la tâche avec le nom "voeux d'affichage"
-            jeu condition de démarrage à la “Commencez Fait”
-            exécuter imprimer "Bonjour tout le monde!"
-        d'ajouter la condition aver le nom “Commencez Fait”
-            lorsque l'événement de démarrage est fait
-        d'ajouter la condition aver le nom “Tâche Fait”
-            lorsque la tâche avec le nom "voeux d'affichage" est fait 
-    fin
-
-** Listing 4.  Atomic Framework version of "Hello World!" in French Text **
-
-As it has become apparent, one designer can model a process using a BPMN diagram, be edited in speech text in any language, and have the changes appear in the diagram.
 
 ## Atomic Framework Scripting Language ##
 
