@@ -13,4 +13,4 @@ The Atomic Platform achieves several goals by virtue of its simplistic design.
 * **Universal** - with a runtime library for mobile and desktop operating systems, and future runtime libraries for browsers and databases, any business logic can be applied to any platform
 * **Compatible with presentation and storage layers** - use client-side or browser-based UIs and persist your data in your preferred storage platform 
 
-Find out more information at [http://atomicplatform.github.io/Core].
+Find out more information at (http://atomicplatform.github.io/Core).
